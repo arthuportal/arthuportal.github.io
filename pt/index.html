@@ -11,6 +11,7 @@
 
         html, body {
             margin: 0;
+            background-color: black;
         }
 
         body {
@@ -18,7 +19,11 @@
             flex-direction: column;
             align-items: center;
             font-family: "mainfont";
-            background-color: black;
+            background-image: url("../assets/imgs/main/artprtl-background.png"); /* ps2 bios :) */
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
             color: white;
         }
 
@@ -28,69 +33,158 @@
         }
 
         .teh-space {
-            height: 9rem;
+            height: 8rem;
+        }
+
+        .teh-lil-space {
+            height: 2rem;
         }
 
         .border {
-            border: 4px solid white;
-            border-radius: 12px;
+            border: 2px solid white;
+            border-radius: 8px;
         }
 
         .row {
             display: flex;
+            width: 70%;
+            height: 70%;
             justify-content: center;
-            flex-wrap: wrap;
         }
 
         a {
             display: block;
             text-align: center;
         }
+
+        .comments {
+            align-items: center;
+            width: 100%;
+            height: 50%;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .comment {
+            width: 50%;
+            height: 50%;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            background: white;
+            padding: 15px;
+            color: black;
+        }
+
+        .pfp {
+            width: 20%;
+            height: 20%;
+            object-fit: cover;
+        }
+
+        .comment-content {
+            flex: 1;
+        }
+
+        .comment-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .comment-header h3 {
+            margin: 0;
+        }
+
+        .comment-content p {
+            font-size: 18px;
+            margin-bottom: 0;
+        }
     </style>
 
     <title>O Website do ArthuPortal</title>
-    <link rel=icon href="../assets/imgs/artprtl-icon.png">
-    <meta property="og:title" content="O Website do ArthuPortal" />
-    <meta property="og:description" content="O melhor website no mundo, feito pela pessoa que ganhou prêmios: ARTHUPORTAL!!!!!!!!!!" />
-    <meta property="og:url" content="https://arthuportal.github.io/pt/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://arthuportal.github.io/assets/imgs/artprtl-og-image.png"/>
+    <link rel=icon href="../assets/imgs/main/artprtl-icon.png">
+    <meta property="og:title" content="O Website do ArthuPortal"/>
+    <meta property="og:description" content="O melhor site do mundo!!!!!!!!!!"/>
+    <meta property="og:url" content="https://arthuportal.github.io/pt/"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:image" content="https://arthuportal.github.io/assets/imgs/main/artprtl-og-image.png"/>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
 </head>
-    
+
 <body>
     <div class="teh-space"></div>
 
-    <img src="../assets/imgs/artprtl-logo.png" alt="The ArthuPortal Website" >
+    <img src="../assets/imgs/main/artprtl-logo.png" alt="O Website do ArthuPortal" >
 
     <div class="teh-space"></div>
-
-    <h1>O melhor website do mundo - ArthuPortal</h1>
-    <img src="../assets/imgs/5stars.png" alt="5 Stars">
-    <h1>Esse website mudou a minha vida - ArthuPortal</h1>
-    <img src="../assets/imgs/5stars.png" alt="5 Stars">
-    
     <div class="teh-space"></div>
 
-    <h1>Jogos</h1>
+    <div class="comments">
+        <div class="comment">
+            <img src="../assets/imgs/main/wheatley-icon.png" class="pfp">
+            <div class="comment-content">
+                <div class="comment-header">
+                    <h3>ArthuPortal</h3>
+                </div>
 
-    <div class="row">
-        <a href="https://arthuportal.itch.io/annoying-dog-clicker">
-            <img src="../assets/imgs/adc-640x480.png" alt="Annoying Dog Clicker" width="320" height="240" class="border">
-        </a>
-
-        <a href="https://arthuportal.itch.io/dimension-squared-gm">
-            <img src="../assets/imgs/d2sa-320x240.png" alt="Dimension Squared: Still Alive" width="320" height="240" class="border">
-        </a>
+                <img src="../assets/imgs/main/5stars.png" alt="Cinco estrelas" width="40%" height="40%">
+                <p>Este é o melhor site do mundo</p>
+            </div>
+        </div>
     </div>
+
+    <div class="teh-lil-space"></div>
+
+    <div class="comments">
+        <div class="comment">
+            <img src="../assets/imgs/main/wheatley-icon.png" class="pfp">
+            <div class="comment-content">
+                <div class="comment-header">
+                    <h3>ArthuPortal</h3>
+                </div>
+
+                <img src="../assets/imgs/main/5stars.png" alt="Cinco estrelas" width="40%" height="40%">
+                <p>Este site mudou a minha vida!!!!</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="teh-lil-space"></div>
+
+    <div class="comments">
+        <div class="comment">
+            <img src="../assets/imgs/main/nouser-icon.png" class="pfp">
+            <div class="comment-content">
+                <div class="comment-header">
+                    <h3>Usuário anônimo</h3>
+                </div>
+
+                <img src="../assets/imgs/main/0stars.png" alt="Zero estrelas" width="40%" height="40%">
+                <p>[[Hyperlink Bloqueado]]</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="teh-space"></div>
 
     <h1>Projetos</h1>
 
+    <div class="teh-lil-space"></div>
+
     <div class="row">
+        <a href="https://arthuportal.itch.io/annoying-dog-clicker">
+            <img src="../assets/imgs/adc/adc-640x480.png" alt="Annoying Dog Clicker" width="320" height="240" class="border">
+        </a>
+
+        <a href="https://arthuportal.itch.io/dimension-squared-gm">
+            <img src="../assets/imgs/d2sa/d2sa-320x240.png" alt="Dimension Squared: Still Alive" width="320" height="240" class="border">
+        </a>
+
         <a href="https://arthuportal.github.io/undertale-wii">
-            <img src="../assets/imgs/utwii-640x480.png" alt="Undertale Wii" width="320" height="240" class="border">
+            <img src="../assets/imgs/utwii/utwii-640x480.png" alt="Undertale Wii" width="320" height="240" class="border">
         </a>
     </div>
 
